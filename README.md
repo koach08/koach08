@@ -1,35 +1,36 @@
-## 語学学習と研究に役立つ道具を作っています
+# koach08
 
-大学で教えながら、教員・学習者・研究者が使えるソフトウェアを個人で開発しています。できるだけ公開しながら作っていきます。
+[English](#english) · [Español](#español) · [日本語](#日本語)
 
-### 公開しているもの
-- [research-navigator](https://github.com/koach08/research-navigator)：AI の助言、引用ネットワーク、研究動向の確認ができる文献管理ツール
-- [eduplanner-desktop](https://github.com/koach08/eduplanner-desktop)：教員向けの、オフラインで使える授業計画アプリ
-- [claude-code-skills](https://github.com/koach08/claude-code-skills)：開発者・研究者・教育者向けの Claude Code スキル集
-- [brain-ui](https://github.com/koach08/brain-ui)：メモと機能を点の集まりとして操作する画面
+## English
 
-### 一緒にやりたい方を探しています
-- 授業で試して、感想をくださる先生
-- 開発や翻訳に参加できる方
-- 共同研究や、資金面の支援に関心のある方
+I teach at a university and build software for teaching, research, and development. Feedback, test reports, and small pull requests are welcome.
 
-ご連絡は [LinkedIn](https://www.linkedin.com/in/koachshigaki/) からお願いします。
+| Project | What it does | Try it | Contribute |
+|---|---|---|---|
+| **EduPlanner Desktop** | Plan lessons and manage timetables offline. | [Try the sample class and lesson](https://github.com/koach08/eduplanner-desktop/pull/1) | [Test first launch and saving on Windows or Linux](https://github.com/koach08/eduplanner-desktop/pull/1) |
+| **Research Navigator** | Search multiple literature sources, remove duplicates, and organize papers. | [Run locally with Supabase and an Anthropic API key](https://github.com/koach08/research-navigator#setup--セットアップ) | [Report a search or setup issue](https://github.com/koach08/research-navigator/issues) |
+| **Kotoba Code** | A Japanese-language CLI for exploring code and reviewing edits before applying them. | [Run the offline demo, no API key needed](https://github.com/koach08/kotoba-code#最初に試す) | [Test on Windows or Linux, or suggest a documentation fix](https://github.com/koach08/kotoba-code/issues/1) |
 
----
+## Español
 
-## Tools for language learning and research
+Doy clases en una universidad y desarrollo herramientas para la docencia, la investigación y la programación. Agradezco los comentarios, los informes de pruebas y las pequeñas contribuciones de código.
 
-I teach at a university and build software for teachers, learners and researchers as a personal project, in the open where I can.
+| Proyecto | Qué hace | Cómo probarlo | Cómo colaborar |
+|---|---|---|---|
+| **EduPlanner Desktop** | Permite planificar clases y gestionar horarios sin conexión. | [Prueba con un grupo y una clase de ejemplo](https://github.com/koach08/eduplanner-desktop/pull/1) | [Verifica el primer inicio y el guardado en Windows o Linux](https://github.com/koach08/eduplanner-desktop/pull/1) |
+| **Research Navigator** | Busca en varias fuentes bibliográficas, elimina duplicados y organiza artículos. | [Ejecútalo en local con Supabase y una clave de API de Anthropic](https://github.com/koach08/research-navigator#setup--セットアップ) | [Informa de un problema de búsqueda o configuración](https://github.com/koach08/research-navigator/issues) |
+| **Kotoba Code** | Una herramienta de línea de comandos en japonés para explorar código y revisar cambios antes de aplicarlos. | [Prueba la demo sin conexión ni clave de API](https://github.com/koach08/kotoba-code#最初に試す) | [Pruébalo en Windows o Linux, o sugiere mejoras en la documentación](https://github.com/koach08/kotoba-code/issues/1) |
 
-### Public projects
-- [research-navigator](https://github.com/koach08/research-navigator): literature management with an AI advisor, citation networks and trend monitoring
-- [eduplanner-desktop](https://github.com/koach08/eduplanner-desktop): offline lesson planning app for educators
-- [claude-code-skills](https://github.com/koach08/claude-code-skills): Claude Code skills for developers, academics and educators
-- [brain-ui](https://github.com/koach08/brain-ui): notes and features as a point cloud you can operate
+## 日本語
 
-### Looking for collaborators
-- Teachers who can try the tools in class and share feedback
-- Developers and translators
-- Partners interested in joint research or funding
+大学で教えながら、授業・研究・ソフトウェア開発に役立つ道具を作っています。感想、動作報告、小さな修正PRを歓迎します。
 
-Please reach me on [LinkedIn](https://www.linkedin.com/in/koachshigaki/).
+| 代表作 | できること | 試す | 協力する |
+|---|---|---|---|
+| **EduPlanner Desktop** | 授業計画や時間割をオフラインで管理する。 | [架空のクラスで授業計画を作る](https://github.com/koach08/eduplanner-desktop/pull/1) | [Windows・Linuxで初回起動と保存を確認](https://github.com/koach08/eduplanner-desktop/pull/1) |
+| **Research Navigator** | 複数の文献データベースを検索し、重複を除いて論文を整理する。 | [SupabaseとAnthropic APIキーを用意して起動](https://github.com/koach08/research-navigator#setup--セットアップ) | [検索やセットアップの問題を報告](https://github.com/koach08/research-navigator/issues) |
+| **Kotoba Code** | 日本語で相談しながらコードを調べ、変更内容を確認してから適用するCLI。 | [APIキー不要のオフラインデモ](https://github.com/koach08/kotoba-code#最初に試す) | [Windows・Linuxで試す、またはREADMEの改善を提案](https://github.com/koach08/kotoba-code/issues/1) |
+
+[All public repositories · Todos los repositorios públicos · 公開リポジトリ一覧](https://github.com/koach08?tab=repositories)  
+[Contact · Contacto · 連絡先 — LinkedIn](https://www.linkedin.com/in/koachshigaki/)
