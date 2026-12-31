@@ -8,7 +8,7 @@ I teach at a university and build software for teaching, research, and developme
 
 ### Support independent development
 
-Sponsorship would help me spend more time maintaining and improving the tools I build for educators, researchers, and developers. It would support Windows and Linux testing for EduPlanner Desktop and Kotoba Code, clearer setup guides for Research Navigator, and sample projects and datasets people can try with confidence.
+I come up with ideas for tools that could make teaching, research, and software development easier. Sponsorship would help me turn those ideas into tools others can try and keep improving them once they’re public. It would support Windows and Linux testing for EduPlanner Desktop and Kotoba Code, clearer setup guides for Research Navigator, and sample projects and datasets people can try with confidence.
 
 | Project | What it does | Try it | Contribute |
 |---|---|---|---|
@@ -22,7 +22,7 @@ Doy clases en una universidad y desarrollo herramientas para la docencia, la inv
 
 ### Apoya el desarrollo independiente
 
-Tu apoyo me ayudaría a dedicar más tiempo a mantener y mejorar las herramientas que desarrollo para docentes, investigadores y programadores. Serviría para probar EduPlanner Desktop y Kotoba Code en Windows y Linux, mejorar las guías de instalación de Research Navigator y preparar proyectos y datos de ejemplo fáciles de probar.
+Propongo ideas para facilitar el trabajo de docentes, investigadores y desarrolladores. Tu apoyo me ayudaría a convertir esas ideas en herramientas que otras personas puedan probar y a seguir mejorándolas después de publicarlas. Serviría para probar EduPlanner Desktop y Kotoba Code en Windows y Linux, mejorar las guías de instalación de Research Navigator y preparar proyectos y datos de ejemplo fáciles de probar.
 
 | Proyecto | Qué hace | Cómo probarlo | Cómo colaborar |
 |---|---|---|---|
@@ -36,7 +36,7 @@ Tu apoyo me ayudaría a dedicar más tiempo a mantener y mejorar las herramienta
 
 ### 個人開発を応援する
 
-支援は、教育・研究・開発に役立つ公開ツールを継続して改善する時間につながります。EduPlanner DesktopとKotoba CodeのWindows・Linuxでの動作確認、Research Navigatorの導入ガイドの改善、誰でも試せるサンプルやデータの整備に充てたいと考えています。
+教育・研究・開発の現場で「あったらいい」と思う道具を自分で企画しています。支援があれば、そのアイデアを誰かが試せる形にし、公開後も改善を続ける時間を確保できます。EduPlanner DesktopとKotoba CodeのWindows・Linuxでの動作確認、Research Navigatorの導入ガイドの改善、誰でも試せるサンプルやデータの整備に充てたいと考えています。
 
 | 代表作 | できること | 試す | 協力する |
 |---|---|---|---|
