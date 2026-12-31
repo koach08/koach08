@@ -6,6 +6,10 @@
 
 I teach at a university and build software for teaching, research, and development. Feedback, test reports, and small pull requests are welcome.
 
+### Support independent development
+
+Sponsorship would help me spend more time maintaining and improving the tools I build for educators, researchers, and developers. It would support Windows and Linux testing for EduPlanner Desktop and Kotoba Code, clearer setup guides for Research Navigator, and sample projects and datasets people can try with confidence.
+
 | Project | What it does | Try it | Contribute |
 |---|---|---|---|
 | **EduPlanner Desktop** | Plan lessons and manage timetables offline. | [Try the sample class and lesson](https://github.com/koach08/eduplanner-desktop/pull/1) | [Test first launch and saving on Windows or Linux](https://github.com/koach08/eduplanner-desktop/pull/1) |
@@ -16,6 +20,10 @@ I teach at a university and build software for teaching, research, and developme
 
 Doy clases en una universidad y desarrollo herramientas para la docencia, la investigación y la programación. Agradezco los comentarios, los informes de pruebas y las pequeñas contribuciones de código.
 
+### Apoya el desarrollo independiente
+
+Tu apoyo me ayudaría a dedicar más tiempo a mantener y mejorar las herramientas que desarrollo para docentes, investigadores y programadores. Serviría para probar EduPlanner Desktop y Kotoba Code en Windows y Linux, mejorar las guías de instalación de Research Navigator y preparar proyectos y datos de ejemplo fáciles de probar.
+
 | Proyecto | Qué hace | Cómo probarlo | Cómo colaborar |
 |---|---|---|---|
 | **EduPlanner Desktop** | Permite planificar clases y gestionar horarios sin conexión. | [Prueba con un grupo y una clase de ejemplo](https://github.com/koach08/eduplanner-desktop/pull/1) | [Verifica el primer inicio y el guardado en Windows o Linux](https://github.com/koach08/eduplanner-desktop/pull/1) |
@@ -25,6 +33,10 @@ Doy clases en una universidad y desarrollo herramientas para la docencia, la inv
 ## 日本語
 
 大学で教えながら、授業・研究・ソフトウェア開発に役立つ道具を作っています。感想、動作報告、小さな修正PRを歓迎します。
+
+### 個人開発を応援する
+
+支援は、教育・研究・開発に役立つ公開ツールを継続して改善する時間につながります。EduPlanner DesktopとKotoba CodeのWindows・Linuxでの動作確認、Research Navigatorの導入ガイドの改善、誰でも試せるサンプルやデータの整備に充てたいと考えています。
 
 | 代表作 | できること | 試す | 協力する |
 |---|---|---|---|
