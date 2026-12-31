@@ -4,11 +4,11 @@
 
 ## English
 
-I teach at a university and build software for teaching, research, and development. Feedback, test reports, and small pull requests are welcome.
+I teach at a university and build software from ideas I come up with. Here are a few projects you can explore and contribute to.
 
 ### Support independent development
 
-I come up with ideas for tools that could make teaching, research, and software development easier. Sponsorship would help me turn those ideas into tools others can try and keep improving them once they’re public. It would support Windows and Linux testing for EduPlanner Desktop and Kotoba Code, clearer setup guides for Research Navigator, and sample projects and datasets people can try with confidence.
+Sponsorship would give me more time to turn my ideas into software people can use. It would help me build prototypes, test on more platforms, make projects easier to try, and maintain the tools I release.
 
 | Project | What it does | Try it | Contribute |
 |---|---|---|---|
@@ -18,11 +18,11 @@ I come up with ideas for tools that could make teaching, research, and software 
 
 ## Español
 
-Doy clases en una universidad y desarrollo herramientas para la docencia, la investigación y la programación. Agradezco los comentarios, los informes de pruebas y las pequeñas contribuciones de código.
+Doy clases en una universidad y desarrollo software a partir de mis propias ideas. Aquí puedes explorar algunos de mis proyectos y colaborar en ellos.
 
 ### Apoya el desarrollo independiente
 
-Propongo ideas para facilitar el trabajo de docentes, investigadores y desarrolladores. Tu apoyo me ayudaría a convertir esas ideas en herramientas que otras personas puedan probar y a seguir mejorándolas después de publicarlas. Serviría para probar EduPlanner Desktop y Kotoba Code en Windows y Linux, mejorar las guías de instalación de Research Navigator y preparar proyectos y datos de ejemplo fáciles de probar.
+Tu apoyo me permitiría dedicar más tiempo a convertir mis ideas en software útil: crear prototipos, hacer pruebas en más plataformas, facilitar que otras personas prueben los proyectos y mantener las herramientas que publique.
 
 | Proyecto | Qué hace | Cómo probarlo | Cómo colaborar |
 |---|---|---|---|
@@ -32,11 +32,11 @@ Propongo ideas para facilitar el trabajo de docentes, investigadores y desarroll
 
 ## 日本語
 
-大学で教えながら、授業・研究・ソフトウェア開発に役立つ道具を作っています。感想、動作報告、小さな修正PRを歓迎します。
+大学で教えながら、自分で考えたアイデアをソフトウェアにしています。ここでは、試したり改善に協力したりできる作品を紹介しています。
 
 ### 個人開発を応援する
 
-教育・研究・開発の現場で「あったらいい」と思う道具を自分で企画しています。支援があれば、そのアイデアを誰かが試せる形にし、公開後も改善を続ける時間を確保できます。EduPlanner DesktopとKotoba CodeのWindows・Linuxでの動作確認、Research Navigatorの導入ガイドの改善、誰でも試せるサンプルやデータの整備に充てたいと考えています。
+支援があれば、自分で考えたアイデアを使えるソフトウェアにする時間を増やせます。試作、複数の環境での動作確認、初めての人が試しやすくするための整備、公開したツールの保守に充てたいと考えています。
 
 | 代表作 | できること | 試す | 協力する |
 |---|---|---|---|
