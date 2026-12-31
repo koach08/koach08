@@ -16,6 +16,16 @@ Sponsorship would give me more time to turn my ideas into software people can us
 | **Research Navigator** | Search multiple literature sources, remove duplicates, and organize papers. | [Run locally with Supabase and an Anthropic API key](https://github.com/koach08/research-navigator#setup--セットアップ) | [Report a search or setup issue](https://github.com/koach08/research-navigator/issues) |
 | **Kotoba Code** | A Japanese-language CLI for exploring code and reviewing edits before applying them. | [Run the offline demo, no API key needed](https://github.com/koach08/kotoba-code#最初に試す) | [Test on Windows or Linux, or suggest a documentation fix](https://github.com/koach08/kotoba-code/issues/1) |
 
+### Language learning platforms
+
+These platforms are introduced here as learning tools. Their source code remains private.
+
+| Platform | What it does | Website |
+|---|---|---|
+| **Gengo Dojo (言語道場)** | English pronunciation, vocabulary and expression practice. | [Visit Gengo Dojo](https://www.gengodojo.app/) |
+| **Mehre Persian Coach** | Persian vocabulary, verb conjugation and conversation practice. | [Visit Mehre](https://mehre-persian-coach.vercel.app/) (access restricted) |
+| **Spanish Coach** | Spanish vocabulary and verb conjugation practice. | [Visit Spanish Coach](https://spanish-platform-sigma.vercel.app/) |
+
 ## Español
 
 Doy clases en una universidad y desarrollo software a partir de mis propias ideas. Aquí puedes explorar algunos de mis proyectos y colaborar en ellos.
@@ -30,6 +40,16 @@ Tu apoyo me permitiría dedicar más tiempo a convertir mis ideas en software ú
 | **Research Navigator** | Busca en varias fuentes bibliográficas, elimina duplicados y organiza artículos. | [Ejecútalo en local con Supabase y una clave de API de Anthropic](https://github.com/koach08/research-navigator#setup--セットアップ) | [Informa de un problema de búsqueda o configuración](https://github.com/koach08/research-navigator/issues) |
 | **Kotoba Code** | Una herramienta de línea de comandos en japonés para explorar código y revisar cambios antes de aplicarlos. | [Prueba la demo sin conexión ni clave de API](https://github.com/koach08/kotoba-code#最初に試す) | [Pruébalo en Windows o Linux, o sugiere mejoras en la documentación](https://github.com/koach08/kotoba-code/issues/1) |
 
+### Plataformas de aprendizaje de idiomas
+
+Presento estas plataformas como herramientas de aprendizaje. Su código fuente sigue siendo privado.
+
+| Plataforma | Qué hace | Sitio web |
+|---|---|---|
+| **Gengo Dojo (言語道場)** | Práctica de pronunciación, vocabulario y expresiones en inglés. | [Visitar Gengo Dojo](https://www.gengodojo.app/) |
+| **Mehre Persian Coach** | Práctica de vocabulario, conjugación verbal y conversación en persa. | [Visitar Mehre](https://mehre-persian-coach.vercel.app/) (acceso restringido) |
+| **Spanish Coach** | Práctica de vocabulario y conjugación verbal en español. | [Visitar Spanish Coach](https://spanish-platform-sigma.vercel.app/) |
+
 ## 日本語
 
 大学で教えながら、自分で考えたアイデアをソフトウェアにしています。ここでは、試したり改善に協力したりできる作品を紹介しています。
@@ -43,6 +63,16 @@ Tu apoyo me permitiría dedicar más tiempo a convertir mis ideas en software ú
 | **EduPlanner Desktop** | 授業計画や時間割をオフラインで管理する。 | [架空のクラスで授業計画を作る](https://github.com/koach08/eduplanner-desktop/pull/1) | [Windows・Linuxで初回起動と保存を確認](https://github.com/koach08/eduplanner-desktop/pull/1) |
 | **Research Navigator** | 複数の文献データベースを検索し、重複を除いて論文を整理する。 | [SupabaseとAnthropic APIキーを用意して起動](https://github.com/koach08/research-navigator#setup--セットアップ) | [検索やセットアップの問題を報告](https://github.com/koach08/research-navigator/issues) |
 | **Kotoba Code** | 日本語で相談しながらコードを調べ、変更内容を確認してから適用するCLI。 | [APIキー不要のオフラインデモ](https://github.com/koach08/kotoba-code#最初に試す) | [Windows・Linuxで試す、またはREADMEの改善を提案](https://github.com/koach08/kotoba-code/issues/1) |
+
+### 語学学習プラットフォーム
+
+学習ツールとして、以下のプラットフォームを紹介します。ソースコードは非公開です。
+
+| プラットフォーム | できること | ウェブサイト |
+|---|---|---|
+| **言語道場（Gengo Dojo）** | 英語の発音・語彙・表現を練習する。 | [言語道場](https://www.gengodojo.app/) |
+| **Mehre Persian Coach** | ペルシア語の語彙・動詞活用・会話を練習する。 | [Mehre](https://mehre-persian-coach.vercel.app/)（アクセス制限あり） |
+| **Spanish Coach** | スペイン語の語彙・動詞活用を練習する。 | [Spanish Coach](https://spanish-platform-sigma.vercel.app/) |
 
 [All public repositories · Todos los repositorios públicos · 公開リポジトリ一覧](https://github.com/koach08?tab=repositories)  
 [Contact · Contacto · 連絡先 — LinkedIn](https://www.linkedin.com/in/koachshigaki/)
